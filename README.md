@@ -16,6 +16,6 @@
 
 
 
-# Contact Me: [LinkedIn](https://www.linkedin.com/in/aksandr-al-ghazali/), [Telegram](http://t.me/dragodui), [Gmail](mailto:alghazaliaks123@gmail.com), [Discord](https://discordapp.com/users/397769034483105793) <img width="58" height="62" alt="dancing-gopher" src="./assets/dancing-gopher.gif" />
+# Contact Me: [LinkedIn](https://www.linkedin.com/in/aksandr-al-ghazali/), [Telegram](http://t.me/dragodui), [Gmail](mailto:alghazaliaks123@gmail.com) <img width="58" height="62" alt="dancing-gopher" src="./assets/dancing-gopher.gif" />
 
 
