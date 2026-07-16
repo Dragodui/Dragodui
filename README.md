@@ -16,4 +16,4 @@
 
 
 
-# Contact Me: [LinkedIn](https://www.linkedin.com/in/aksandr-al-ghazali/), [Telegram](http://t.me/dragodui), [Gmail](mailto:alghazaliaks123@gmail.com), [Discord](https://discordapp.com/users/397769034483105793)  <img src="https://github.com/user-attachments/assets/aac7d4e4-9839-44f3-88ee-6c970288f26f"/>
+# Contact Me: [LinkedIn](https://www.linkedin.com/in/aksandr-al-ghazali/), [Telegram](http://t.me/dragodui), [Gmail](mailto:alghazaliaks123@gmail.com), [Discord](https://discordapp.com/users/397769034483105793)  <img width="192" height="192" alt="dancing-gopher" src="https://github.com/user-attachments/assets/38869683-1057-4e5c-8a72-302d19013fa5" />
