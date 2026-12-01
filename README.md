@@ -10,7 +10,7 @@
 
 ###
 
-[![My Skills](https://skillicons.dev/icons?i=typescript,javascript,golang,python,expressjs,nestjs,react,nextjs,postgresql,mysql,mongodb,redis,aws,gcp,githubactions,git,docker,kubernetes&theme=dark&perline=9)]()
+[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=golang,c,typescript,javascript,python,react,postgresql,mysql,redis,aws,gcp,azure,docker,kubernetes&theme=dark&perline=7)]()
 
 ###
 
